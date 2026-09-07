@@ -1,8 +1,15 @@
-# Welcome to Tocyn
+![Tocyn Banner](tocyn_github_repo_header.webp)
 
-Tocyn is Welsh for “ticket”: an MIT-licensed helpdesk project growing from [Luminatick](https://github.com/05ng/luminatick) into a multi-tenant application on Cloudflare.
+# Tocyn
 
-The project is in early development. Secure multi-tenancy and the new roadmap are work in progress.
+[![License: MIT](https://shieldcn.dev/github/license/nathcymru/Tocyn.svg)](LICENSE)
+[![CI](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml/badge.svg)](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml)
+
+Tocyn (Welsh for "ticket") is an open-source helpdesk being developed into a feature-rich, multi-tenant application on the Cloudflare serverless edge.
+
+**Status: early development.** The inherited application provides the starting point. Multi-tenancy and the roadmap below are development targets, not a claim that tenant isolation has been independently verified. There is no stable Tocyn release yet.
+
+Tocyn is a fork of [Luminatick by 05ng](https://github.com/05ng/luminatick), retained under the MIT licence with the original copyright notice.
 
 ## Start here
 
