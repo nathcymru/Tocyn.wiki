@@ -1,5 +1,4 @@
-![Tocyn Banner](tocyn_github_repo_header.webp)
-
+![Tocyn Banner](https://github.com/nathcymru/Tocyn/tocyn_github_repo_header.webp)
 # Tocyn
 
 [![License: MIT](https://shieldcn.dev/github/license/nathcymru/Tocyn.svg)](LICENSE)
