@@ -1,8 +1,9 @@
-![Tocyn Banner](https://github.com/nathcymru/Tocyn/tocyn_github_repo_header.webp)
+![Tocyn Banner](https://raw.githubusercontent.com/nathcymru/Tocyn/main/tocyn_github_repo_header.webp)
+
 # Tocyn
 
-[![License: MIT](https://shieldcn.dev/github/license/nathcymru/Tocyn.svg)](LICENSE)
-[![CI](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml/badge.svg)](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml)
+[![License: MIT](https://shieldcn.dev/github/license/nathcymru/Tocyn.svg)](https://github.com/nathcymru/Tocyn/blob/main/LICENSE)
+[![CI](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml)
 
 Tocyn (Welsh for "ticket") is an open-source helpdesk being developed into a feature-rich, multi-tenant application on the Cloudflare serverless edge.
 
