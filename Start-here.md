@@ -1,15 +1,29 @@
 # Start here
 
-## I want to try Tocyn
+## What Tocyn is
 
-Begin with the [contributor guide](https://github.com/nathcymru/Tocyn/blob/main/CONTRIBUTING.md). Work in a development environment with synthetic data. Installation, local migrations and interface commands are documented there; a clean-checkout verification is tracked in [issue #20](https://github.com/nathcymru/Tocyn/issues/20).
+Tocyn is a pre-release, open-source, multi-tenant helpdesk/support system built around a Cloudflare Worker API, D1, R2, Durable Objects, Workers AI and Vectorize, with operator/dashboard, customer portal and widget surfaces.
 
-Some inherited bindings contact remote services. Check configuration and potential charges before running integrations.
+It is a fork of Luminatick, but Tocyn's current roadmap, tenant model and governance are maintained independently in this repository.
 
-## I want to contribute
+## What works today
 
-Choose a bounded issue, read its acceptance criteria and comment before starting substantial work. Documentation, accessibility testing, bug reproduction and code review are useful contributions even if you are new to Cloudflare.
+Current source includes core authentication/permissions, tickets/conversations, portal/API/widget paths, knowledge/AI-assistance foundations, tenant-qualified ownership, R2-backed attachments/offloaded bodies, real-time Durable Object coordination and email transport foundations.
 
-## I am evaluating deployment
+## What is still planned
 
-The [deployment guide](https://github.com/nathcymru/Tocyn/blob/main/docs/deployment.md) currently describes inherited behaviour, including Resend. It is not evidence that the multi-tenant target is production-ready. Check the roadmap and security status before using the project with real customer data.
+The roadmap includes isolated beta/prod environments, Slack and other external channels, support-email expansion, deeper operator UX, measurable FidesLang privacy metadata, policy-gated autonomous backend actions and production-readiness work.
+
+Do not interpret roadmap pages as claims that those capabilities are deployed.
+
+## Recommended reading order
+
+1. [[System-architecture]]
+2. [[Architecture-and-tenant-isolation]]
+3. [[Roadmap-and-releases]] and [[Approved-architectural-roadmap]]
+4. [[Channels-and-conversation-model]]
+5. [[AI-and-autonomous-operations]]
+6. [[PRIVACY_ARCHITECTURE]]
+7. [[Architecture-decision-records]]
+
+For contribution/security/privacy policy, also read the repository `CONTRIBUTING.md`, `AGENTS.md`, `SECURITY.md` and `PRIVACY_POLICY.md`.

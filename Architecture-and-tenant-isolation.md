@@ -1,22 +1,40 @@
-> **Approved roadmap update — 8 September 2026:** The [architectural roadmap](Approved-architectural-roadmap) and [migration record](Backlog-migration-2026-09-08) supersede earlier version-based scheduling and overlapping issue ownership below. Historical text/evidence is preserved. #49 has no architectural milestone; releases/deployments remain separate.
-
 # Architecture and tenant isolation
 
-The inherited code has an agent dashboard, customer portal, widget and Worker backend. Its configuration includes D1, R2, Durable Objects, Workers AI, Vectorize and Workflows.
+## Core invariant
 
-Tocyn's direction is a Cloudflare-only application architecture with multi-tenant operation. A public project contact page using Web3Forms is separate from that application.
+Tenant identity is an authorisation property, not user-controlled routing metadata.
 
-## Isolation work
+```mermaid
+flowchart TD
+    R[Request / provider event] --> A{Authenticate or verify origin}
+    A -->|fail| X[Deny]
+    A -->|success| T[Resolve verified tenant scope]
+    T --> O{Resource owned by that scope?}
+    O -->|no| X
+    O -->|yes| S[Scoped repositories and storage]
+    S --> D1[(D1)]
+    S --> R2[(R2)]
+    S --> VX[(Vectorize derived data)]
+```
 
-Tenant boundaries must be reviewed across authentication, membership, database reads and writes, storage keys, real-time events, background tasks, email, API keys and AI retrieval. A trusted tenant context must be enforced through each operation.
+In prose: a request/event is authenticated before a tenant is trusted; the resource must belong to that verified scope; only then may tenant-scoped repository/storage interfaces reach D1/R2/derived vectors.
 
-[Issue #19](https://github.com/nathcymru/Tocyn/issues/19) tracks the design and cross-tenant regression tests. This page does not claim those controls are already complete.
+## Current source state
 
-## Privacy metadata
+Phase 1 migrations qualify core ownership by `tenant_id`, including users, groups, tickets, articles, attachments, memberships and support-email configuration. Composite tenant-qualified relationships prevent same-shaped identifiers in another tenant from satisfying ownership references.
 
-FidesLang work starts with an inventory of applicable data and processing boundaries. v0.1.0 targets majority coverage; v0.2.0 targets all applicable areas and optional end-user capabilities. Disabling those capabilities must not disable access control or tenant isolation.
+R2 keys and Vectorize IDs do not independently grant access. Retention code deliberately retains ownership/manifests until R2/vector cleanup succeeds, so failed external deletion remains retryable.
 
+The real-time endpoint verifies the operator/admin token before routing to a Durable Object named by the verified tenant.
 
-## Accepted omnichannel and cost-governance decisions
+## External channels and automation
 
-The 8 September 2026 [omnichannel roadmap](Omnichannel-implementation-roadmap) adds cost-policy contracts in v0.1.0 and six dependent channel specifications in v0.3.0. See the [accepted ADRs](Architecture-decision-records), [#49](https://github.com/nathcymru/Tocyn/issues/49) and [#50](https://github.com/nathcymru/Tocyn/issues/50). These are planned features, not production readiness claims; existing privacy/email objectives and deployment gates remain in force.
+Provider path fields, webhook payloads and automation rule contents never establish tenant authority. Each integration must authenticate/verify its connection and resolve a stored tenant ownership mapping before canonical conversation processing.
+
+## Privacy metadata boundary
+
+Future FidesLang privacy metadata is descriptive governance metadata, not an access-control mechanism. Missing or disabled privacy tooling must never weaken tenant isolation.
+
+## Evidence
+
+Detailed implementation/review evidence remains in the repository under [`docs/architecture/multitenancy/`](https://github.com/nathcymru/Tocyn/tree/main/docs/architecture/multitenancy).

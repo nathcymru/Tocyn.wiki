@@ -1,21 +1,44 @@
-> **Approved roadmap update — 8 September 2026:** The [architectural roadmap](Approved-architectural-roadmap) and [migration record](Backlog-migration-2026-09-08) supersede earlier version-based scheduling and overlapping issue ownership below. Historical text/evidence is preserved. #49 has no architectural milestone; releases/deployments remain separate.
-
 # Deployment and operating costs
 
-The application aims to make practical use of Cloudflare's free allowances and avoid server administration. Charges depend on workload, enabled services and current provider terms.
+## Current status
 
-Follow the versioned [deployment guide](https://github.com/nathcymru/Tocyn/blob/main/docs/deployment.md). It still uses inherited Luminatick resource names and Resend for outbound email. Cloudflare-native replacement is targeted for v0.3.0.
+Tocyn does not currently have an owner-approved production deployment date. Repository Worker configuration is implementation/development configuration and may retain inherited Luminatick resource names; it is not proof that the corresponding Tocyn production resources have been provisioned.
 
-Before a real deployment, establish:
-- Separate development and production resources and credentials.
-- The service limits and usage controls for enabled integrations.
-- Tested authentication email, replies and failure handling.
-- Backup, restore, migration and rollback procedures.
-- The security and tenant-isolation status of the exact version deployed.
+Current server configuration references D1, R2, a Durable Object, Vectorize, Workers AI and a Cloudflare Workflow. There is no Queue or Cloudflare Calls binding in current `apps/server/wrangler.json`.
 
-These operational checks are work to complete, not guarantees supplied by an early-development repository. The public project's Web3Forms contact form is outside the application deployment.
+## Environment roadmap
 
+- **M0.3 — Preview & Beta Environments:** isolated, reproducible private-beta deployment and rehearsal.
+- **M0.4 — Production Readiness:** production cutover/rollback and operational acceptance after beta evidence.
 
-## Accepted omnichannel and cost-governance decisions
+Preview/beta must not unintentionally read or mutate production tenant data or reuse production credentials.
 
-The 8 September 2026 [omnichannel roadmap](Omnichannel-implementation-roadmap) adds cost-policy contracts in v0.1.0 and six dependent channel specifications in v0.3.0. See the [accepted ADRs](Architecture-decision-records), [#49](https://github.com/nathcymru/Tocyn/issues/49) and [#50](https://github.com/nathcymru/Tocyn/issues/50). These are planned features, not production readiness claims; existing privacy/email objectives and deployment gates remain in force.
+## Cost/capacity governance
+
+Tocyn distinguishes minimum beta guardrails from the full long-term resource-budget system:
+
+- #93 / N37 — private-beta resource guardrails (`beta-blocker`);
+- #50 and #64 / N08 — broader application resource budgets;
+- #90 / N34 — owner/tenant cost and capacity controls.
+
+The first private beta therefore requires bounded resource safety, not completion of the full future commercial capacity-control programme.
+
+## Cost estimates
+
+Do not publish fixed operating-cost claims from architecture alone. Cloudflare/provider pricing, included quotas and workload shape change over time. A deployer must calculate current expected cost from:
+
+- number/size of D1 operations and stored records;
+- R2 stored bytes and operations;
+- Vectorize dimensions/queries/storage;
+- Workers AI model/token/compute usage;
+- Durable Object request/storage/realtime behaviour;
+- Workflow executions;
+- Resend or replacement mail transport;
+- future channel-provider charges;
+- monitoring/logging and custom integrations.
+
+Record resource consumption during implementation acceptance so later cost forecasts use measured behaviour rather than generic provider examples.
+
+## Production boundary
+
+No document, passing CI run, milestone date or cost estimate authorises deployment. Remote provisioning/migration/cutover remains controlled by the relevant M0.3/M0.4 issue and explicit owner authority.

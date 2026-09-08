@@ -1,38 +1,51 @@
-> **Approved roadmap update — 8 September 2026:** The [architectural roadmap](Approved-architectural-roadmap) and [migration record](Backlog-migration-2026-09-08) supersede earlier version-based scheduling and overlapping issue ownership below. Historical text/evidence is preserved. #49 has no architectural milestone; releases/deployments remain separate.
+# Tocyn Wiki
 
-![Tocyn Banner](https://raw.githubusercontent.com/nathcymru/Tocyn/main/tocyn_github_repo_header.webp)
+[![Sponsor Tocyn](https://shieldcn.dev/github/sponsors/nathcymru.svg)](https://github.com/sponsors/nathcymru)
 
-# Tocyn
+Tocyn is an open-source, multi-tenant helpdesk/support system for Cloudflare's edge application stack. It is **pre-release** and the Tocyn project does not currently operate a hosted customer helpdesk service.
 
-[![License: MIT](https://shieldcn.dev/github/license/nathcymru/Tocyn.svg)](https://github.com/nathcymru/Tocyn/blob/main/LICENSE)
-[![Cloudflare Workers](https://shieldcn.dev/badge/Cloudflare-Workers-F38020.svg?logo=cloudflare)](https://github.com/nathcymru/Tocyn/wiki/Architecture-and-tenant-isolation)
-[![CI](https://shieldcn.dev/github/ci/nathcymru/Tocyn.svg)](https://github.com/nathcymru/Tocyn/actions/workflows/ci.yml)
-[![CodeQL enabled](https://shieldcn.dev/badge/CodeQL-enabled-2088FF.svg?logo=github)](https://github.com/nathcymru/Tocyn/security/code-scanning)
+## Start points
 
-Tocyn (Welsh for "ticket") is an open-source helpdesk being developed into a feature-rich, multi-tenant application on the Cloudflare serverless edge.
+- **New to the project:** [[Start-here]]
+- **How Tocyn works:** [[System-architecture]]
+- **Tenant/security model:** [[Architecture-and-tenant-isolation]]
+- **Channels:** [[Channels-and-conversation-model]]
+- **AI and governed autonomous operations:** [[AI-and-autonomous-operations]]
+- **Approved roadmap:** [[Approved-architectural-roadmap]]
+- **Releases and milestone model:** [[Roadmap-and-releases]]
+- **Architecture decisions:** [[Architecture-decision-records]]
+- **Privacy engineering:** [[PRIVACY_ARCHITECTURE]]
+- **GDPR deployer technical guide:** [[GDPR_COMPLIANCE_USER_GUIDE]]
+- **Deployment/costs:** [[Deployment-and-operating-costs]]
 
-**Status: early development.** The inherited application provides the starting point. Multi-tenancy and the roadmap below are development targets, not a claim that tenant isolation has been independently verified. There is no stable Tocyn release yet.
+## Status discipline
 
-Tocyn is a fork of [Luminatick by 05ng](https://github.com/05ng/luminatick), retained under the MIT licence with the original copyright notice.
+Wiki pages distinguish **Implemented**, **Approved / planned**, and **Not yet implemented**. An approved roadmap item is not a deployment claim.
 
-## Start here
+The current first-beta target is a human-led API/portal private beta, candidate `v0.4.0-beta.1`, forecast 21 November 2026. No prerelease tag or production deployment is implied by that forecast.
 
-- [Trying Tocyn](https://github.com/nathcymru/Tocyn/wiki/Start-here)
-- [Architecture and tenant isolation](https://github.com/nathcymru/Tocyn/wiki/Architecture-and-tenant-isolation)
-- [Deployment and operating costs](https://github.com/nathcymru/Tocyn/wiki/Deployment-and-operating-costs)
-- [Contributor guide](https://github.com/nathcymru/Tocyn/wiki/Contributor-guide)
-- [Roadmap and releases](https://github.com/nathcymru/Tocyn/wiki/Roadmap-and-releases)
+## Contributors
 
-## Join the project
+Tocyn is improved by contributors across code, documentation, testing, issue reports, design feedback and review.
 
-Questions and ideas belong in [Discussions](https://github.com/nathcymru/Tocyn/discussions).
+[![Tocyn contributors](https://shieldcn.dev/contributors/nathcymru/Tocyn.svg)](https://github.com/nathcymru/Tocyn/graphs/contributors)
 
-Reproducible bugs and agreed development tasks belong in [Issues](https://github.com/nathcymru/Tocyn/issues).
+See the repository [CONTRIBUTORS.md](https://github.com/nathcymru/Tocyn/blob/main/CONTRIBUTORS.md) and [CONTRIBUTING.md](https://github.com/nathcymru/Tocyn/blob/main/CONTRIBUTING.md).
 
-Report vulnerabilities through our [private security reporting process](https://github.com/nathcymru/Tocyn/blob/main/SECURITY.md).
+## Support Tocyn
 
-Documentation improvements are welcome through pull requests. The versioned documentation in the repository remains authoritative.
+Optional sponsorship helps cover project-related hosting, documentation, testing and development-service costs. Tocyn has three monthly GitHub Sponsors tiers: **$1**, **$3**, and **$5**. Sponsorship does not buy private features, roadmap priority, an SLA or a hosted Tocyn service.
 
-## Accepted omnichannel and cost-governance decisions
+[![Tocyn sponsors](https://shieldcn.dev/sponsors/nathcymru.svg)](https://github.com/sponsors/nathcymru)
 
-The 8 September 2026 [omnichannel roadmap](Omnichannel-implementation-roadmap) adds cost-policy contracts in v0.1.0 and six dependent channel specifications in v0.3.0. See the [accepted ADRs](Architecture-decision-records), [#49](https://github.com/nathcymru/Tocyn/issues/49) and [#50](https://github.com/nathcymru/Tocyn/issues/50). These are planned features, not production readiness claims; existing privacy/email objectives and deployment gates remain in force.
+See [SPONSORS.md](https://github.com/nathcymru/Tocyn/blob/main/SPONSORS.md) or [sponsor Tocyn on GitHub](https://github.com/sponsors/nathcymru).
+
+## Repository sources
+
+The repository contains version-controlled architecture/privacy source under `docs/`, plus community/security policies at root. Where a Wiki page and repository technical page cover the same architecture, code and the reviewed repository source are implementation authority; Wiki is the navigable public presentation.
+
+## Planning and historical evidence
+
+- [Live Tocyn Project](https://github.com/users/nathcymru/projects/4)
+- [[Backlog-migration-2026-09-08]]
+- [[Historical-Wiki-before-documentation-finalisation]]

@@ -1,18 +1,49 @@
-> **Approved roadmap update — 8 September 2026:** The [architectural roadmap](Approved-architectural-roadmap) and [migration record](Backlog-migration-2026-09-08) supersede earlier version-based scheduling and overlapping issue ownership below. Historical text/evidence is preserved. #49 has no architectural milestone; releases/deployments remain separate.
-
 # Omnichannel implementation roadmap
 
-Accepted 8 September 2026; implementation pending.
+## Architectural rule
 
-Tracking issue: [#49](https://github.com/nathcymru/Tocyn/issues/49). Start with [#50](https://github.com/nathcymru/Tocyn/issues/50) (v0.1.0 cost-policy contracts), then [#51](https://github.com/nathcymru/Tocyn/issues/51). All six omnichannel specifications target the existing v0.3.0 milestone; dates are not promised.
+External channels plug into Tocyn's canonical ticket/conversation model through authenticated adapters. Provider payloads and provider identifiers do not create a separate helpdesk model or confer tenant authority.
 
-- [#51](https://github.com/nathcymru/Tocyn/issues/51) — v0.3.0: establish shared omnichannel ingestion and delivery contracts
-- [#52](https://github.com/nathcymru/Tocyn/issues/52) — v0.3.0: extend tenant API and implement reliable signed outbound webhooks
-- [#53](https://github.com/nathcymru/Tocyn/issues/53) — v0.3.0: implement tenant-owned Slack support channels
-- [#54](https://github.com/nathcymru/Tocyn/issues/54) — v0.3.0: implement tenant-owned Microsoft Teams support channels
-- [#55](https://github.com/nathcymru/Tocyn/issues/55) — v0.3.0: implement tenant-owned WhatsApp Cloud API messaging
-- [#56](https://github.com/nathcymru/Tocyn/issues/56) — v0.3.0: implement tenant-owned Telegram support messaging
+## Current sequencing
 
-The four vendor issues carry `help wanted`; their integration depends on stable shared contracts. Enterprise API extensions and vendor adapters use the shared outbox independently.
+1. **API/portal first beta** — prove tenant isolation, canonical conversation persistence, operator handling and reply path with human operators.
+2. **Shared adapter foundations** — canonical provider-event normalisation, durable outbound dispatch/recovery and relevant telemetry.
+3. **Slack** — first substantial external bidirectional messaging adapter after the API/portal beta.
+4. **Support email / Teams / WhatsApp / Telegram** — deliver through their M7 milestones and shared adapter contracts, with safe parallel work where dependencies permit.
+5. **Cross-channel continuity** — preserve a service-user conversation across verified channel changes without weakening identity/tenant boundaries.
 
-[Accepted ADRs](Architecture-decision-records). Preserve #18 Cloudflare email work, #19 tenant acceptance and #42 deployment gates; #48 governs UI primitives. Signal, LinkedIn, audio/video, RMM, centrally managed provider apps and WhatsApp templates are outside these six specifications.
+The exact ordering after the first beta can move with real dependency/provider evidence; milestone architecture should not be rewritten merely to produce a prettier sequence.
+
+## M7 integration milestones
+
+| Milestone | Capability | Approved target forecast |
+| --- | --- | --- |
+| M7.1 | WhatsApp | 3 April 2027 |
+| M7.2 | Telegram | 8 April 2027 |
+| M7.3 | Slack | 23 January 2027 |
+| M7.4 | Microsoft Teams | 31 March 2027 |
+| M7.5 | Support Email | 4 February 2027 |
+
+These are capacity forecasts, not deployment commitments.
+
+## Shared acceptance pattern
+
+```mermaid
+flowchart LR
+  P[Provider event] --> V[Verify provider + tenant-owned connection]
+  V --> N[Normalize / deduplicate]
+  N --> C[Canonical Tocyn conversation]
+  C --> O[Operator]
+  O --> D[Shared outbound dispatch]
+  D --> P2[Correct provider/thread/topic]
+```
+
+In prose: each integration authenticates the provider/tenant connection first, normalises/deduplicates the event into canonical Tocyn state, presents it to the operator, then dispatches the reply to the verified original provider context.
+
+## Tracker
+
+Issue #49 is the cross-roadmap omnichannel tracker. It deliberately has no architectural milestone so completion of all channel work does not keep M1.2 artificially open.
+
+## Email note
+
+Authentication/transactional mail and support-email conversations are separate capabilities ([ADR-0013](ADR-0013-email-capability-boundaries)). Cloudflare-native authentication-mail migration is not automatically a prerequisite for the support-email channel.

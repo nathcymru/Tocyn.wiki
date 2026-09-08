@@ -18,3 +18,12 @@ Roadmap: [#49](https://github.com/nathcymru/Tocyn/issues/49). Cross-cutting prer
 - [ADR-0011: Architectural milestones and API/portal-first private beta](ADR-0011-Architectural-milestones-and-private-beta)
 
 Current schedules and ownership: [approved architectural roadmap](Approved-architectural-roadmap). Earlier ADR principles remain; #50 is not a first-beta blocker and the narrow beta guardrails are tracked separately.
+
+## Repository-reviewed decisions — issue #96
+
+- [ADR-0012 — Canonical conversations and channel adapters](ADR-0012-canonical-conversations-and-channel-adapters)
+- [ADR-0013 — Authentication mail and support-email conversations are separate capabilities](ADR-0013-email-capability-boundaries)
+- [ADR-0014 — Living delivery state uses baseline, forecast and actual evidence](ADR-0014-living-delivery-state)
+- [ADR-0015 — Privacy metadata is not an access-control authority](ADR-0015-privacy-metadata-boundary)
+
+Accepted decisions describe architecture; implementation status remains governed by current code and the linked roadmap issues.
