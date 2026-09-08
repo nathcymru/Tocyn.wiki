@@ -13,3 +13,8 @@ Roadmap: [#49](https://github.com/nathcymru/Tocyn/issues/49). Cross-cutting prer
 - [ADR-0007: One active direct-message ticket and conservative gratitude handling](ADR-0007-Direct-message-lifecycle-and-gratitude)
 - [ADR-0008: WhatsApp free-form-only replies in v1](ADR-0008-WhatsApp-free-form-window)
 - [ADR-0009: Normalized events and reliable delivery](ADR-0009-Normalized-events-and-reliable-delivery)
+
+- [ADR-0010: Policy-gated actions and controlled reference validation](ADR-0010-Policy-gated-actions-and-reference-validation)
+- [ADR-0011: Architectural milestones and API/portal-first private beta](ADR-0011-Architectural-milestones-and-private-beta)
+
+Current schedules and ownership: [approved architectural roadmap](Approved-architectural-roadmap). Earlier ADR principles remain; #50 is not a first-beta blocker and the narrow beta guardrails are tracked separately.
