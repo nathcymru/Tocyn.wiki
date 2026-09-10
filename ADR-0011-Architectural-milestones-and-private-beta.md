@@ -23,3 +23,8 @@ First beta candidate v0.4.0-beta.1: 2026-11-21. Support email: 2027-02-04. Auton
 Exact beta blockers: [#20](https://github.com/nathcymru/Tocyn/issues/20), [#57](https://github.com/nathcymru/Tocyn/issues/57), [#58](https://github.com/nathcymru/Tocyn/issues/58), [#19](https://github.com/nathcymru/Tocyn/issues/19), [#59](https://github.com/nathcymru/Tocyn/issues/59), [#60](https://github.com/nathcymru/Tocyn/issues/60), [#63](https://github.com/nathcymru/Tocyn/issues/63), [#61](https://github.com/nathcymru/Tocyn/issues/61), [#62](https://github.com/nathcymru/Tocyn/issues/62), [#21](https://github.com/nathcymru/Tocyn/issues/21), [#93](https://github.com/nathcymru/Tocyn/issues/93), [#65](https://github.com/nathcymru/Tocyn/issues/65).
 
 [Full schedule and actual issue mapping](Approved-architectural-roadmap). [Historical reconciliation](Backlog-migration-2026-09-08).
+
+
+## Owner addendum — 10 September 2026
+
+[[Post-beta-master-baseline]] controls current sequencing and review policy. Accepted architecture remains; governed actions #79/#80/#81 are implementation pending. Beta.1 is published local-only at `049ea82a02571681f834bcd87d43253603edf71f`; beta.2 requires full #73 SLA and #137 ownership/routing. M8/M9 are accepted direction, implementation pending. Historical dates above remain evidence; current calculated forecasts do not replace baseline history. Zero default Copilot reviews; owner PR-only review bypass after substantive checks, signing and thread resolution.

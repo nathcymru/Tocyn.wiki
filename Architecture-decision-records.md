@@ -27,3 +27,21 @@ Current schedules and ownership: [approved architectural roadmap](Approved-archi
 - [ADR-0015 — Privacy metadata is not an access-control authority](ADR-0015-privacy-metadata-boundary)
 
 Accepted decisions describe architecture; implementation status remains governed by current code and the linked roadmap issues.
+
+## Accepted post-beta direction — implementation pending
+
+The owner-approved [[Post-beta-master-baseline]] reconciles source number collisions by topic. ADR-0001–0015 remain preserved; explicit addenda supersede changed scheduling/release guidance.
+
+- [ADR-0016 — Tocyn is a helpdesk, not a CRM or marketing-engagement platform](ADR-0016-product-boundary-and-release-gates)
+- [ADR-0017 — Persistent operator workspace replaces route-driven ticket handling](ADR-0017-persistent-operator-workspace)
+- [ADR-0018 — Durable operator attention state is distinct from canonical conversation state](ADR-0018-durable-operator-attention-and-continuity)
+- [ADR-0019 — Cognitive accessibility and attention control are product architecture requirements](ADR-0019-cognitive-accessibility-and-attention-control)
+- [ADR-0020 — Operator AI augments existing human workflows instead of creating a parallel UI](ADR-0020-human-led-ai-assistance)
+- [ADR-0021 — Operational observability and service-level objectives](ADR-0021-observability-and-accountable-feedback)
+- [ADR-0022 — Deployment residency and jurisdiction boundaries](ADR-0022-data-residency-and-storage-boundaries)
+- [ADR-0023 — Realtime support communications use conversation-linked support sessions](ADR-0023-realtime-state-and-collaboration)
+- [ADR-0024 — Operator applets are declarative views over governed Tocyn capabilities](ADR-0024-governed-workspace-applets)
+- [ADR-0025 — Tenant AI is a logical retrieval boundary, not a separately trained model](ADR-0025-knowledge-and-contextual-assistance)
+- [ADR-0026 — Cloudflare Access authenticates workforce entry; Tocyn authorises application capabilities](ADR-0026-access-identity-and-permission-boundaries)
+- [ADR-0027 — Customer tickets, back-office work and service problems are distinct linked records](ADR-0027-linked-work-and-workflow-continuity)
+- [ADR-0028 — Service feedback and reporting are bounded, event-derived support operations](ADR-0028-operator-feedback-and-learning-loops)

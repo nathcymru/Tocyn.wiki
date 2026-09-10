@@ -17,6 +17,7 @@
 
 - [[Approved-architectural-roadmap]]
 - [[Roadmap-and-releases]]
+- [[Post-beta-master-baseline]]
 - [[Omnichannel-implementation-roadmap]]
 - [[Deployment-and-operating-costs]]
 - [[Backlog-migration-2026-09-08]]
@@ -36,8 +37,3 @@
 - [Contributors](https://github.com/nathcymru/Tocyn/blob/main/CONTRIBUTORS.md)
 - [Sponsors](https://github.com/nathcymru/Tocyn/blob/main/SPONSORS.md)
 - [Sponsor on GitHub](https://github.com/sponsors/nathcymru)
-
-### Historical evidence
-
-- [[Historical-Wiki-before-documentation-finalisation]]
-- [[Contributor-guide]]

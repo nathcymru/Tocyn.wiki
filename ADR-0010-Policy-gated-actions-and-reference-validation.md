@@ -41,3 +41,8 @@ First autonomous reference execution uses a typed/schema-validated, versioned, b
 Prove governed execution before choosing a real customer adapter. Later real integrations add provider authentication, permissions, resource mapping, rate limits, lifecycle and sandbox acceptance without redesigning authority. The reference harness is not production customer capability. Human-led API/portal beta remains independent of autonomous execution.
 
 Implementation: [#79](https://github.com/nathcymru/Tocyn/issues/79), [#80](https://github.com/nathcymru/Tocyn/issues/80), [#81](https://github.com/nathcymru/Tocyn/issues/81), [#82](https://github.com/nathcymru/Tocyn/issues/82), [#83](https://github.com/nathcymru/Tocyn/issues/83), [#86](https://github.com/nathcymru/Tocyn/issues/86), [#78](https://github.com/nathcymru/Tocyn/issues/78).
+
+
+## Owner addendum — 10 September 2026
+
+[[Post-beta-master-baseline]] controls current sequencing and review policy. Accepted architecture remains; governed actions #79/#80/#81 are implementation pending. Beta.1 is published local-only at `049ea82a02571681f834bcd87d43253603edf71f`; beta.2 requires full #73 SLA and #137 ownership/routing. M8/M9 are accepted direction, implementation pending. Historical dates above remain evidence; current calculated forecasts do not replace baseline history. Zero default Copilot reviews; owner PR-only review bypass after substantive checks, signing and thread resolution.
